@@ -32,9 +32,9 @@ Welcome to our work **AI-Face**, for fairness benchmark in AI-generated face det
 The AI-Face Dataset is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode)
 
 ## Download
-You can access and download the images of AI-Face dataset [here](https://purdue0-my.sharepoint.com/:f:/g/personal/lin1785_purdue_edu/EoFNIgrp3A5JiIbP5fv9BqABUnbp_BnHKbvpR1xGUTaM7g?e=u5cmIy).
+You can access and download the images of AI-Face dataset [here](https://www.datadepot.rcac.purdue.edu/hu968/AI-Face-FairnessBench/AI_Face_imagesV2/).
 
-You can download the annotations [here](https://purdue0-my.sharepoint.com/:f:/g/personal/lin1785_purdue_edu/IgA_6O457sRAR5tmhBnIRTwRARCrVHJ7TC4paxwrBszapfU?e=ZJ82Gx)
+You can download the annotations [here](https://www.datadepot.rcac.purdue.edu/hu968/AI-Face-FairnessBench/AI_Face_annotationsV2/)
 If you have any questions, please send an email to lin1785@purdue.edu, hu968@purdue.edu
 
  
@@ -89,7 +89,7 @@ AI-Face Dataset
 ```
 
 ## 3. Load Pretrained Weights
-Before running the training code, make sure you load the pre-trained weights. You can download *Xception* model trained on ImageNet (through this [link](https://purdue0-my.sharepoint.com/:f:/g/personal/lin1785_purdue_edu/Ev9aYYYBI5dGoKq_ib2FnbYBWM9un-dpLBX9UwfedInMSQ?e=A2nqXO)).
+Before running the training code, make sure you load the pre-trained weights. You can download *Xception* model trained on ImageNet (through this [link](https://www.datadepot.rcac.purdue.edu/hu968/AI-Face-FairnessBench/Pre_trained_backbones/)).
 
 ## 4. Train
 To run the training code, you should first go to the [`./training/`](./training/) folder, then run [`train_test.py`](training/train_test.py):
@@ -134,7 +134,7 @@ To train ViT-b/16 and UnivFD, please run  [`train_test_vit.py`](training/train_t
 | PG-FDD    |  [fair_df_detector.py](./training/detectors/fair_df_detector.py) | [Preserving Fairness Generalization in Deepfake Detection](https://arxiv.org/abs/2402.17229) | 
 
 ## 🚀 Checkpoints
-Checkpoints of detectors trained on our AI-Face can be downloaded through the [link](https://purdue0-my.sharepoint.com/:f:/g/personal/lin1785_purdue_edu/EsNU0g9QQP5Dgf74rgmydfoB-gWRy2zRpqnuE8sONgQ5mw?e=1wvy2j).
+Checkpoints of detectors trained on our AI-Face can be downloaded through the [link](https://www.datadepot.rcac.purdue.edu/hu968/AI-Face-FairnessBench/AI_Face_Benchmark_ckp/).
 
 ## 📢 Update Notes
 This is our second version of the dataset; here, we list the key differences between the first version. For more details on the initial version, refer to our [paper](https://arxiv.org/pdf/2406.00783v2).
